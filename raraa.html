@@ -917,15 +917,16 @@ body{
 
 
 
+
 /* ===========================================
-   TABLET ONLY — SHORTER BUTTONS
+   TABLET ONLY — SAME SIZE BUTTONS
 =========================================== */
 
 @media (min-width:481px) and (max-width:900px){
 
     .column .head,
     .column .btn{
-        width:82%;
+        width:calc(82% - var(--mouth-width) - var(--mouth-gap));
     }
 
     .ra-head .head{
@@ -933,6 +934,7 @@ body{
     }
 
 }
+
 
 
 </style>
